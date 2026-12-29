@@ -7,6 +7,6 @@ Wren PDF never sends anything by itself. To report a problem with the app, or an
 - [Report an inappropriate or wrong written answer](https://github.com/paigautham-hue/wren-pdf-site/issues/new?template=answer.yml)
 - [Report another problem](https://github.com/paigautham-hue/wren-pdf-site/issues/new?template=problem.yml)
 
-If you would rather not post publicly, use the support contact shown on the app's Microsoft Store page.
+If you would rather not post publicly, use the support contact shown on the app's Microsoft Store or App Store page.
 
 Every report is read. An answer that is reported as inappropriate is reviewed, and where the app can be changed to prevent it (for example by tightening the checks an answer must pass, or changing the model), that change is made in a later version.
