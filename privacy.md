@@ -2,7 +2,7 @@
 
 Last updated: 29 December 2026
 
-Wren PDF does not collect, store or transmit any personal information. Your documents never leave your computer, phone or tablet. This policy covers Wren PDF for Windows and Mac, and Wren PDF Reader for iPhone and iPad.
+Wren PDF does not collect, store or transmit any personal information. Your documents never leave your computer, phone or tablet. This policy covers Wren PDF for Windows and Mac, and Wren PDF Reader on the App Store for iPhone, iPad and Mac.
 
 ## What stays on your computer
 
@@ -16,7 +16,7 @@ The app works fully without an internet connection. It connects only in the case
 
 - **Optional model downloads.** Two optional features use a model that runs on your computer: matching by meaning (about 23 MB) and written answers (about 2.6 GB). If you choose to download one, the model file is fetched from huggingface.co. After that the model runs on your computer with no connection.
 - **Optional text-recognition languages.** English is included. If you choose to add another language, its data file is downloaded from raw.githubusercontent.com.
-- **Updates.** The Microsoft Store version is updated by the Microsoft Store and makes no update requests of its own. The Mac version and Windows versions installed outside the Store can check github.com for a newer version; the check asks only for the list of releases, can be turned off in Preferences, and nothing is downloaded or installed unless you ask.
+- **Updates.** The Microsoft Store and Mac App Store versions are updated by their stores and make no update requests of their own. Mac and Windows versions installed outside those stores can check github.com for a newer version; the check asks only for the list of releases, can be turned off in Preferences, and nothing is downloaded or installed unless you ask.
 
 ## iPhone and iPad
 
